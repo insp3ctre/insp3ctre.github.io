@@ -1,1 +1,13 @@
 /*styles.css*/
+
+.item {
+	/*display: inline;*/
+	font-size: 20px;
+	margin: 20px;
+	/*float: inside;*/
+    padding: 20px;
+	background-color: lightblue;
+	color: black;
+	border: 10px solid black;
+	width: auto;
+	/*box-shadow: 10px 10px 5px 2px black;*/
