@@ -8,6 +8,7 @@
 * {
     font-family: 'Times New Roman', Times, serif;
     font-size: 14;
+    color: rgb(80, 80, 80);
 }
 
 body {
@@ -28,7 +29,6 @@ body {
 }
 
 #nav-bar a {
-    color: black;
     text-decoration: none;
 }
 
@@ -41,7 +41,6 @@ body {
     justify-content: space-between;
     align-items: center;
     background-color: darkblue;
-    color: white;
 }
 
 .site-footer a {
@@ -50,4 +49,5 @@ body {
 
 .site-footer a:hover {
     text-decoration: underline;
+    color: white;
 }
