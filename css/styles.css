@@ -46,6 +46,7 @@ body {
     padding-bottom: 20px;
     padding-left: 20px;
     border-radius: 40px;
+    justify-items: center;
 }
 
 .site-footer a {
