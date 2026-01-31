@@ -3,11 +3,17 @@
 .item {
 	/*display: inline;*/
 	font-size: 20px;
-	margin: 20px;
-	/*float: inside;*/
+	margin-left: 20px;
+	margin-right: 20px;
+	margin-top: 20px;
     padding: 20px;
 	background-color: lightblue;
 	color: black;
-	border: 10px solid black;
+	border: 5px solid black;
 	width: auto;
-	/*box-shadow: 10px 10px 5px 2px black;*/
+}
+
+#times {
+	margin-left: 20px;
+	margin-right: 20px;
+}
