@@ -1,6 +1,31 @@
 /*styles.css*/
+/* 
+    # = id 
+    . = class
+*/
 
-.test {
+body {
+    background-color: rgb(30, 36, 36);
+}
+
+#test {
     font-weight: bold;
     font-style: italic;
+    color: red;
+}
+
+#nav-bar {
+    background-color: darkblue;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+}
+
+#nav-bar a {
+    color: black;
+    text-decoration: none;
+}
+
+#nav-bar a:hover {
+    text-decoration: underline;
 }
