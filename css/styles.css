@@ -4,6 +4,12 @@
     . = class
 */
 
+/* defaults */
+* {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14;
+}
+
 body {
     background-color: rgb(30, 36, 36);
 }
@@ -27,5 +33,21 @@ body {
 }
 
 #nav-bar a:hover {
+    text-decoration: underline;
+}
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darkblue;
+    color: white;
+}
+
+.site-footer a {
+    text-decoration: none;
+}
+
+.site-footer a:hover {
     text-decoration: underline;
 }
