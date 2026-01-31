@@ -26,6 +26,7 @@ body {
     padding-top: 20px;
     padding-bottom: 20px;
     padding-left: 20px;
+    border-radius: 40px;
 }
 
 #nav-bar a {
@@ -44,6 +45,7 @@ body {
     padding-top: 20px;
     padding-bottom: 20px;
     padding-left: 20px;
+    border-radius: 40px;
 }
 
 .site-footer a {
@@ -52,5 +54,4 @@ body {
 
 .site-footer a:hover {
     text-decoration: underline;
-    color: white;
 }
