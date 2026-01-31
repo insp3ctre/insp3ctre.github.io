@@ -1,19 +1,1 @@
 /*styles.css*/
-
-.item {
-	/*display: inline;*/
-	font-size: 20px;
-	margin-left: 20px;
-	margin-right: 20px;
-	margin-top: 20px;
-    padding: 20px;
-	background-color: lightblue;
-	color: black;
-	border: 5px solid black;
-	width: auto;
-}
-
-#times {
-	margin-left: 20px;
-	margin-right: 20px;
-}
