@@ -27,7 +27,9 @@
 
     function updateTheme() {
       applyTheme();
-      toggle.setAttribute("aria-pressed", String(root.dataset.theme === "dark"));
+      const dark = root.dataset.theme === "dark";
+      toggle.setAttribute("aria-pressed", String(dark));
+      toggle.title = dark ? "Switch to light mode" : "Switch to dark mode";
       themeColor.content = getComputedStyle(root).getPropertyValue("--paper").trim();
     }
 
@@ -41,7 +43,11 @@
       updateTheme();
     });
 
-    systemTheme.addEventListener("change", updateTheme);
+    if (systemTheme.addEventListener) {
+      systemTheme.addEventListener("change", updateTheme);
+    } else {
+      systemTheme.addListener(updateTheme);
+    }
     window.addEventListener("storage", (event) => {
       if (event.key === storageKey || event.key === null) {
         preference = savedTheme();

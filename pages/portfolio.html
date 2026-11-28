@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#f7f4ed">
   <link rel="icon" type="image/png" href="/assets/favicon-as.png" sizes="32x32">
   <title>Experience — Adam Schwarz</title>
-  <script src="/js/theme.js"></script>
-  <link rel="stylesheet" href="/css/styles.css?v=theme">
+  <script src="/js/theme.js?v=floating"></script>
+  <link rel="stylesheet" href="/css/styles.css?v=floating">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -18,10 +18,6 @@
         <span class="initials" aria-hidden="true">AS</span>
         <span>Adam Schwarz</span>
       </a>
-      <button class="theme-toggle" type="button" aria-pressed="false" hidden>
-        <span class="theme-switch" aria-hidden="true"></span>
-        Dark mode
-      </button>
       <nav class="navigation" aria-label="Main navigation">
         <a href="/">Home</a>
         <a href="/pages/about.html">About</a>
@@ -107,5 +103,9 @@
       <a href="https://www.linkedin.com/in/ajschwarz/">LinkedIn <span class="link-arrow diagonal" aria-hidden="true"></span></a>
     </div>
   </footer>
+  <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+    <span class="theme-icon theme-moon" aria-hidden="true"></span>
+    <span class="theme-icon theme-sun" aria-hidden="true"></span>
+  </button>
 </body>
 </html>
