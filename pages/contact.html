@@ -4,16 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Contact Adam Schwarz by email or on LinkedIn.">
-  <meta name="theme-color" content="#101110">
+  <meta name="theme-color" content="#f7f4ed">
   <title>Contact — Adam Schwarz</title>
-  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/styles.css?v=editorial">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="/" aria-label="Adam Schwarz, home"><span class="brand-mark" aria-hidden="true">AS</span><span>Adam Schwarz</span></a>
-      <nav aria-label="Main navigation">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/">
+        <span class="initials" aria-hidden="true">AS</span>
+        <span>Adam Schwarz</span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
         <a href="/">Home</a>
         <a href="/pages/about.html">About</a>
         <a href="/pages/portfolio.html">Experience</a>
@@ -21,23 +24,28 @@
       </nav>
     </div>
   </header>
-  <main class="wrap" id="main">
-    <section class="interior" aria-labelledby="title">
-      <div>
-        <p class="eyebrow"><span class="signal"></span> Contact</p>
-        <h1 id="title">Let’s talk<span class="period">.</span></h1>
-        <p class="intro">Have a question, an idea, or just want to say hello? I’d love to hear from you.</p>
+  <main id="main" tabindex="-1">
+    <section class="shell detail-layout contact-layout" aria-labelledby="contact-title">
+      <div class="detail-copy">
+        <h1 id="contact-title">Let’s <em>talk.</em></h1>
+        <p class="lead">Have a question, an idea, or just want to say hello? I’d love to hear from you.</p>
       </div>
-      <div class="contact-links">
-        <a href="mailto:adam.julian.schwarz@gmail.com"><span><strong>Email me</strong><small>adam.julian.schwarz@gmail.com</small></span><span class="arrow" aria-hidden="true">↗</span></a>
-        <a href="https://www.linkedin.com/in/ajschwarz"><span><strong>LinkedIn</strong><small>Connect with me</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+      <div class="contact-options">
+        <a class="work-link" href="mailto:adam.julian.schwarz@gmail.com">
+          <span><strong>Email me</strong><small>adam.julian.schwarz@gmail.com</small></span>
+          <span class="round-arrow" aria-hidden="true"><span class="link-arrow diagonal"></span></span>
+        </a>
+        <a class="work-link" href="https://www.linkedin.com/in/ajschwarz/">
+          <span><strong>LinkedIn</strong><small>Connect with me</small></span>
+          <span class="round-arrow" aria-hidden="true"><span class="link-arrow diagonal"></span></span>
+        </a>
       </div>
     </section>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-inner">
+    <div class="shell footer-inner">
       <p>© 2026 Adam Schwarz</p>
-      <a href="https://www.linkedin.com/in/ajschwarz">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/ajschwarz/">LinkedIn <span class="link-arrow diagonal" aria-hidden="true"></span></a>
     </div>
   </footer>
 </body>

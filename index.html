@@ -3,17 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Adam Schwarz’s personal portfolio and get in touch.">
-  <meta name="theme-color" content="#101110">
-  <title>Adam Schwarz — Personal Portfolio</title>
-  <link rel="stylesheet" href="/css/styles.css">
+  <meta name="description" content="Adam Schwarz is a software engineer, data analyst, and Python instructor in the Washington, DC–Baltimore area.">
+  <meta name="theme-color" content="#f7f4ed">
+  <title>Adam Schwarz — Software Engineer &amp; Data Analyst</title>
+  <link rel="stylesheet" href="/css/styles.css?v=editorial">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand" href="/" aria-label="Adam Schwarz, home"><span class="brand-mark" aria-hidden="true">AS</span><span>Adam Schwarz</span></a>
-      <nav aria-label="Main navigation">
+    <div class="shell header-inner">
+      <a class="wordmark" href="/">
+        <span class="initials" aria-hidden="true">AS</span>
+        <span>Adam Schwarz</span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
         <a href="/" aria-current="page">Home</a>
         <a href="/pages/about.html">About</a>
         <a href="/pages/portfolio.html">Experience</a>
@@ -21,33 +24,40 @@
       </nav>
     </div>
   </header>
-  <main class="wrap" id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-content">
-        <p class="eyebrow"><span class="signal"></span> Personal portfolio</p>
-        <h1 id="hero-title">Adam<br><span>Schwarz<span class="period">.</span></span></h1>
-        <p class="intro">I’m a software engineer, data analyst, and Python instructor. I build tools that help teams make better use of their data.</p>
-        <div class="actions">
-          <a class="button primary" href="/pages/portfolio.html">View my experience <span aria-hidden="true">↗</span></a>
-          <a class="button secondary" href="/pages/about.html">About me <span aria-hidden="true">→</span></a>
+  <main id="main" tabindex="-1">
+    <div class="shell">
+      <section class="home-hero" aria-labelledby="home-title">
+        <div class="hero-copy">
+          <p class="location"><span aria-hidden="true"></span>Washington, DC–Baltimore area</p>
+          <h1 id="home-title">Adam <em>Schwarz</em></h1>
+          <p class="hero-role">Software engineer, data analyst, and Python instructor.</p>
+          <p class="hero-description">I build tools that help teams make better use of their data.</p>
+          <div class="hero-actions">
+            <a class="button" href="/pages/portfolio.html">View my experience <span class="link-arrow diagonal" aria-hidden="true"></span></a>
+            <a class="text-link" href="/pages/about.html">About me <span class="link-arrow" aria-hidden="true"></span></a>
+          </div>
         </div>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <img src="/assets/chrome-ribbon.webp" alt="" fetchpriority="high">
-        <span class="frame-corner top"></span>
-        <span class="frame-corner bottom"></span>
-      </div>
-    </section>
-    <section class="home-links" aria-label="Explore the site">
-      <a href="/pages/about.html"><span><strong>About me</strong><small>Get to know me</small></span><span class="arrow" aria-hidden="true">↗</span></a>
-      <a href="/pages/portfolio.html"><span><strong>Experience</strong><small>Professional background</small></span><span class="arrow" aria-hidden="true">↗</span></a>
-      <a href="/pages/contact.html"><span><strong>Contact</strong><small>Start a conversation</small></span><span class="arrow" aria-hidden="true">↗</span></a>
-    </section>
+        <div class="hero-image">
+          <img src="/assets/terracotta-courtyard.webp" width="1120" height="1400" fetchpriority="high" alt="">
+        </div>
+      </section>
+      <section class="current-work" aria-labelledby="current-title">
+        <h2 id="current-title">Current work</h2>
+        <a class="work-link" href="/pages/portfolio.html#alytic">
+          <span><strong>Alytic, Inc.</strong><small>Software Engineer and Data Analyst</small></span>
+          <span class="round-arrow" aria-hidden="true"><span class="link-arrow diagonal"></span></span>
+        </a>
+        <a class="work-link" href="/pages/portfolio.html#arlington">
+          <span><strong>Arlington Public Schools</strong><small>Python Instructor</small></span>
+          <span class="round-arrow" aria-hidden="true"><span class="link-arrow diagonal"></span></span>
+        </a>
+      </section>
+    </div>
   </main>
   <footer class="site-footer">
-    <div class="wrap footer-inner">
+    <div class="shell footer-inner">
       <p>© 2026 Adam Schwarz</p>
-      <a href="https://www.linkedin.com/in/ajschwarz">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/ajschwarz/">LinkedIn <span class="link-arrow diagonal" aria-hidden="true"></span></a>
     </div>
   </footer>
 </body>
