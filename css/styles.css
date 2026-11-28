@@ -519,7 +519,7 @@ h1 em { margin-inline-start: .055em; color: var(--accent); font-weight: 400; }
 .project-subtitle { margin-top: 8px; color: var(--accent); font-weight: 700; }
 .project-copy { max-width: 68ch; }
 .project-copy p + p { margin-top: 13px; }
-.project-note { color: var(--muted); font-size: .91rem; }
+.project-note { max-width: 68ch; margin-top: 18px; color: var(--muted); font-size: .91rem; }
 
 @media (max-width: 650px) {
   .project { grid-template-columns: minmax(0, 1fr); }
