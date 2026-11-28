@@ -446,6 +446,8 @@ h1 em { margin-inline-start: .055em; color: var(--accent); font-weight: 400; }
 .role-description { max-width: 64ch; margin-top: 12px; color: var(--muted); }
 .current-role:first-child .dates { color: #f1b39d; }
 .current-role:first-child .role-description { color: var(--panel-muted); }
+.role-location { display: block; margin-top: 3px; color: var(--muted); font-size: .84rem; font-weight: 400; letter-spacing: normal; }
+.current-role:first-child .role-location { color: var(--panel-muted); }
 
 .past-role {
   display: grid;
