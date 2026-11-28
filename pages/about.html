@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#f7f4ed">
   <link rel="icon" type="image/png" href="/assets/favicon-as-transparent.png" sizes="32x32">
   <title>About — Adam Schwarz</title>
-  <script src="/js/theme.js?v=floating"></script>
-  <link rel="stylesheet" href="/css/styles.css?v=floating">
+  <script src="/js/theme.js?v=corner-switch"></script>
+  <link rel="stylesheet" href="/css/styles.css?v=corner-switch">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -57,9 +57,10 @@
       <a href="https://www.linkedin.com/in/ajschwarz/">LinkedIn <span class="link-arrow diagonal" aria-hidden="true"></span></a>
     </div>
   </footer>
-  <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+  <label class="theme-toggle">
+    <input id="theme-toggle" type="checkbox" aria-label="Dark mode" autocomplete="off">
     <span class="theme-icon theme-moon" aria-hidden="true"></span>
     <span class="theme-icon theme-sun" aria-hidden="true"></span>
-  </button>
+  </label>
 </body>
 </html>

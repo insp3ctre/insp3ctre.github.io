@@ -22,19 +22,19 @@
   applyTheme();
 
   document.addEventListener("DOMContentLoaded", () => {
-    const toggle = document.querySelector(".theme-toggle");
+    const toggle = document.querySelector("#theme-toggle");
     const themeColor = document.querySelector('meta[name="theme-color"]');
 
     function updateTheme() {
       applyTheme();
       const dark = root.dataset.theme === "dark";
-      toggle.setAttribute("aria-pressed", String(dark));
-      toggle.title = dark ? "Switch to light mode" : "Switch to dark mode";
+      toggle.checked = dark;
+      toggle.parentElement.title = dark ? "Switch to light mode" : "Switch to dark mode";
       themeColor.content = getComputedStyle(root).getPropertyValue("--paper").trim();
     }
 
-    toggle.addEventListener("click", () => {
-      preference = root.dataset.theme === "dark" ? "light" : "dark";
+    toggle.addEventListener("change", () => {
+      preference = toggle.checked ? "dark" : "light";
       try {
         localStorage.setItem(storageKey, preference);
       } catch {
@@ -63,6 +63,5 @@
     });
 
     updateTheme();
-    toggle.hidden = false;
   });
 })();
